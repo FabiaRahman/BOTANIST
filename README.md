@@ -29,13 +29,13 @@ To run BOTANIST on your local machine:
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/FabiaRahman/BOTANIST.git
 ```
 
 **2. Open the project folder**
 
 ```bash
-cd frontend
+cd BOTANIST
 ```
 
 **3. Install dependencies**
@@ -82,6 +82,35 @@ Some features are interface demonstrations rather than fully automated services:
 - The current prototype does not include a backend, database, or external API integration.
 
 These features can be expanded in future development.
+
+## UN Sustainable Development Goals (SDG) Alignment
+
+BOTANIST aims to support the following United Nations Sustainable Development Goals through accessible plant care information and educational guidance.
+
+### SDG 12: Responsible Consumption and Production
+
+**Target 12.8 – Awareness for Sustainable Development**
+
+BOTANIST aims to make plant care knowledge more accessible and encourage responsible, nature-friendly gardening practices through its bilingual interface and educational plant care guidance.
+
+**Proposed project-level indicators:**
+
+- Number of users accessing plant care educational content.
+- Number of users engaging with plant care guidance.
+- User knowledge improvement measured through feedback or short educational quizzes.
+
+### SDG 13: Climate Action
+
+**Target 13.3 – Climate Change Education and Awareness**
+
+Through its Weather Guide, BOTANIST aims to help users understand how weather conditions can affect plants and learn climate-aware plant care practices.
+
+**Proposed project-level indicators:**
+
+- Number of users accessing weather-related plant care guidance.
+- Percentage of users who can correctly identify appropriate plant care actions under different weather conditions, measured through user feedback or quizzes.
+
+*Note: These are proposed project-level indicators, not official UN SDG indicators. The current prototype demonstrates the concept through sample information and frontend interactions; measurable real-world impact has not yet been established.*
 
 ## AI Tools Disclosure
 
