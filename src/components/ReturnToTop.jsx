@@ -10,11 +10,8 @@ function ReturnToTop() {
   const lastTrigger = useRef(0);
 
   useEffect(() => {
-    setAnimationKey(0);
     lastTrigger.current = 0;
-  }, [location.pathname]);
 
-  useEffect(() => {
     const handleScroll = () => {
       setVisible(window.scrollY > 300);
     };
@@ -66,7 +63,7 @@ function ReturnToTop() {
       title="Return to top"
     >
       <svg
-        key={animationKey}
+        key={`${location.pathname}-${animationKey}`}
         className="return-to-top-animate"
         viewBox="0 0 24 24"
         width="25"

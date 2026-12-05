@@ -17,7 +17,6 @@ import {
   LeafLensIcon,
   BotanistBotIcon,
   WeatherGuideIcon,
-  BotanistMark
 } from './components/BotanistIcons';
 
 // Load saved user information

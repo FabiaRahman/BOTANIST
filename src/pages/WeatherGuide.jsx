@@ -107,22 +107,6 @@ function WeatherGuide() {
     }
   ];
 
-  const days = {
-    sunday: 'রবিবার',
-    monday: 'সোমবার',
-    tuesday: 'মঙ্গলবার',
-    wednesday: 'বুধবার',
-    thursday: 'বৃহস্পতিবার',
-    friday: 'শুক্রবার',
-    saturday: 'শনিবার'
-  };
-
-  const conditionLabels = {
-    vegetable: 'সবজি',
-    leafyVegetable: 'শাক',
-    rootVegetable: 'মূলজাতীয় সবজি'
-  };
-
   return (
     <main className="weather-guide-page">
       <section className="weather-guide-container">

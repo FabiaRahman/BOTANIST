@@ -1,7 +1,6 @@
 
-import { createContext, useContext, useState } from 'react';
-
-const LanguageContext = createContext();
+import { useState } from 'react';
+import { LanguageContext } from './LanguageContextValue';
 
 export function LanguageProvider({ children }) {
   const [language, setLanguage] = useState('bn');
@@ -11,14 +10,8 @@ export function LanguageProvider({ children }) {
   };
 
   return (
-    <LanguageContext.Provider
-      value={{ language, toggleLanguage }}
-    >
+    <LanguageContext.Provider value={{ language, toggleLanguage }}>
       {children}
     </LanguageContext.Provider>
   );
-}
-
-export function useLanguage() {
-  return useContext(LanguageContext);
 }
